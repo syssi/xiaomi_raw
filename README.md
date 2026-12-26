@@ -1,6 +1,7 @@
 # Xiaomi Raw
 
-![GitHub actions](https://github.com/syssi/xiaomi_raw/actions/workflows/ci.yaml/badge.svg)
+[![Hassfest](https://github.com/syssi/xiaomi_raw/actions/workflows/hassfest.yaml/badge.svg?branch=develop)](https://github.com/syssi/xiaomi_raw/actions/workflows/hassfest.yaml)
+[![HACS](https://github.com/syssi/xiaomi_raw/actions/workflows/hacs.yaml/badge.svg?branch=develop)](https://github.com/syssi/xiaomi_raw/actions/workflows/hacs.yaml)
 ![GitHub stars](https://img.shields.io/github/stars/syssi/xiaomi_raw)
 ![GitHub forks](https://img.shields.io/github/forks/syssi/xiaomi_raw)
 ![GitHub watchers](https://img.shields.io/github/watchers/syssi/xiaomi_raw)
